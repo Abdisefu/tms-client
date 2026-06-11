@@ -1,0 +1,28 @@
+{
+  // Visit https://aka.ms/tsconfig to read more about this file
+  "compilerOptions": {
+    // Environment Settings
+    "module": "nodenext",
+    "target": "es2025",       // <-- Updated from "esnext" to "es2025" per material
+    "types": [],
+
+    // Other Outputs
+    "sourceMap": true,
+    "declaration": true,
+    "declarationMap": true,
+
+    // Stricter Typechecking Options (Requested by Material)
+    "strict": true,
+    "noImplicitAny": true,       // <-- Added per material
+    "strictNullChecks": true,    // <-- Added per material
+    "noUncheckedIndexedAccess": true,
+
+    // Style & Recommended Options
+    "jsx": "react-jsx",
+    "verbatimModuleSyntax": true,
+    "isolatedModules": true,
+    "noUncheckedSideEffectImports": true,
+    "moduleDetection": "force",
+    "skipLibCheck": true
+  }
+}
